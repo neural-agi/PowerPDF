@@ -1,7 +1,9 @@
 import { useRef, useState } from 'react'
+import { formatBytes } from '../lib/files'
 import type { Theme } from '../types/theme'
 import { themes, parseTheme } from '../types/theme'
 import { appVersion } from './version'
+import { androidBuild, batchLimits, imageLimits, pdfLimits, productName } from './platform'
 
 export function Settings({
   theme,
@@ -65,8 +67,9 @@ export function Settings({
         </div>
         <div className="panel-body help-content">
           <p>
-            ByteTrim processes images and PDFs on your device. Open a tool, choose files, adjust its
-            settings, and download the result.
+            {productName} processes images and PDFs on your device. Open a tool, choose files,
+            adjust its settings, and{' '}
+            {androidBuild ? 'save or share the result.' : 'download the result.'}
           </p>
           <p>
             Use multiple image files for a batch. In the resizer, a locked preset fits images within
@@ -76,10 +79,17 @@ export function Settings({
             For PDF extraction, ranges such as 1-3,7 select pages once in document order. Use the up
             and down buttons to reorder documents or images.
           </p>
-          <p>
-            Install ByteTrim through your browser’s app installation option. After the first
-            successful online load, the cached tools can work offline.
-          </p>
+          {androidBuild ? (
+            <p>
+              The Android app bundles its tools and can start offline. Choose files stored on your
+              device when you are offline.
+            </p>
+          ) : (
+            <p>
+              Install ByteTrim through your browser’s app installation option. After the first
+              successful online load, the cached tools can work offline.
+            </p>
+          )}
           <a className="text-link" href="#/privacy">
             Read the privacy policy
           </a>
@@ -91,18 +101,26 @@ export function Settings({
         </div>
         <div className="panel-body help-content">
           <p>
-            <strong>Images</strong> · JPEG, PNG and WebP input and output. Up to 50 MiB per file,
-            8,192 pixels per side and 32 megapixels. Browser output support is checked
-            automatically.
+            <strong>Images</strong> · JPEG, PNG and WebP input and output. Up to{' '}
+            {imageLimits.fileMiB} MiB per file,
+            {imageLimits.side.toLocaleString('en-US')} pixels per side and{' '}
+            {imageLimits.pixels / 1_000_000} megapixels. Output support is checked automatically.
           </p>
           <p>
-            <strong>Image batches</strong> · Up to 30 files, 200 MiB total input and 150 MiB
-            retained output. At most two image jobs run together.
+            <strong>Image batches</strong> · Up to {batchLimits.files} files,{' '}
+            {formatBytes(batchLimits.inputBytes)} total input and{' '}
+            {formatBytes(batchLimits.outputBytes)}
+            retained output.{' '}
+            {androidBuild
+              ? 'One image job runs at a time.'
+              : 'At most two image jobs run together.'}
           </p>
           <p>
-            <strong>PDFs</strong> · Unencrypted PDFs, up to 20 files, 50 MiB per file, 100 MiB total
-            input, 300 total pages and 100 MiB combined output. Images to PDF also allows up to 64
-            megapixels combined.
+            <strong>PDFs</strong> · Unencrypted PDFs, up to {pdfLimits.files} files,{' '}
+            {formatBytes(pdfLimits.fileBytes)} per file, {formatBytes(pdfLimits.inputBytes)} total
+            input, {pdfLimits.pages} total pages and {formatBytes(pdfLimits.outputBytes)} combined
+            output. Images to PDF also allows up to {pdfLimits.imagePixels / 1_000_000} megapixels
+            combined.
           </p>
           <p>
             PNG encoding is lossless and has no quality setting. Target file sizes use decimal KB
@@ -110,7 +128,7 @@ export function Settings({
           </p>
           <p>
             PDF signatures may become invalid. Forms, bookmarks and accessibility tags may be lost.
-            Annotations, metadata and active content may remain. ByteTrim does not sanitize or
+            Annotations, metadata and active content may remain. {productName} does not sanitize or
             securely redact PDFs. Original files are preserved.
           </p>
         </div>

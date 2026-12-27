@@ -1,0 +1,79 @@
+.android-shell .brand {
+  white-space: normal;
+}
+
+.android-shell .brand > svg {
+  flex-shrink: 0;
+}
+
+.android-shell .nav-link,
+.android-shell .action,
+.android-shell .theme-control select {
+  min-height: 3rem;
+}
+
+.android-shell .native-export {
+  display: grid;
+  gap: 0.25rem;
+  max-width: 100%;
+}
+
+.android-shell .file-actions {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 42rem) {
+  .android-shell.shell,
+  .android-shell.shell.sidebar-collapsed {
+    display: block;
+  }
+
+  .android-shell .sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    height: auto;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .android-shell .brand-row {
+    grid-column: 1 / -1;
+    min-height: 3.25rem;
+  }
+
+  .android-shell .brand .sidebar-label {
+    display: inline;
+  }
+
+  .android-shell .sidebar nav,
+  .android-shell .sidebar nav ul,
+  .android-shell .sidebar-footer {
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+  }
+
+  .android-shell .sidebar nav .nav-group {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .android-shell .sidebar nav li {
+    flex: 1;
+  }
+
+  .android-shell .sidebar nav ul {
+    gap: 0;
+  }
+
+  .android-shell .sidebar-footer .nav-link {
+    width: clamp(2rem, 10vw, 3rem);
+  }
+
+  .android-shell .topbar {
+    min-height: 3.5rem;
+  }
+}

@@ -1,5 +1,6 @@
 node_modules/
 dist/
+dist-android/
 coverage/
 *.local
 .env*
@@ -32,3 +33,4 @@ keystore.properties
 *.idsig
 *.iml
 .idea/
+.kotlin/

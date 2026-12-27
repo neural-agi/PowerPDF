@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { ArrowDown, ArrowUp, Files, Upload } from 'lucide-react'
+import { androidBuild, exportPrefix, productName } from '../../app/platform'
+import { ExportActions } from '../../components/ExportActions'
 import { useObjectUrl } from '../../hooks/useObjectUrl'
 import { formatBytes } from '../../lib/files'
 import { createZipFiles } from '../../lib/zip'
@@ -39,11 +41,9 @@ function OutputLink({ output }: { output: PdfOutput }) {
           {output.pages} {output.pages === 1 ? 'page' : 'pages'} · {formatBytes(output.blob.size)}
         </span>
       </div>
-      {url && (
-        <a className="action primary" href={url} download={output.name}>
-          Download PDF
-        </a>
-      )}
+      <ExportActions blob={output.blob} url={url} name={output.name} className="action primary">
+        Download PDF
+      </ExportActions>
     </li>
   )
 }
@@ -107,10 +107,15 @@ function PdfOutputs({ outputs }: { outputs: PdfOutput[] }) {
             >
               Create ZIP
             </button>
-            {archiveUrl && (
-              <a className="action primary" href={archiveUrl} download="bytetrim-pdfs.zip">
+            {archive && (
+              <ExportActions
+                blob={archive}
+                url={archiveUrl}
+                name={`${exportPrefix}-pdfs.zip`}
+                className="action primary"
+              >
                 Download ZIP
-              </a>
+              </ExportActions>
             )}
           </div>
         )}
@@ -216,7 +221,9 @@ export function PdfWorkspace({ tool }: { tool: Tool }) {
               accepted.reduce((sum, entry) => sum + (entry.pixels ?? 0), 0) + pixels >
               pdfLimits.imagePixels
             ) {
-              throw new Error('Use up to 64 megapixels of images in one PDF.')
+              throw new Error(
+                `Use up to ${pdfLimits.imagePixels / 1_000_000} megapixels of images in one PDF.`,
+              )
             }
             const thumbnail = await executeImageJob(
               file,
@@ -467,14 +474,19 @@ export function PdfWorkspace({ tool }: { tool: Tool }) {
             >
               <div className="empty-source">
                 <p className="drop-title">
-                  {images
-                    ? 'Drop images here'
-                    : tool === 'split'
-                      ? 'Drop a PDF here'
-                      : 'Drop PDFs here'}
+                  {androidBuild
+                    ? images
+                      ? 'Choose images for this PDF'
+                      : 'Choose PDF documents'
+                    : images
+                      ? 'Drop images here'
+                      : tool === 'split'
+                        ? 'Drop a PDF here'
+                        : 'Drop PDFs here'}
                 </p>
                 <p className="muted">
-                  {images ? 'JPEG, PNG or WebP' : 'Unencrypted PDF files'} · Up to 50 MiB per file
+                  {images ? 'JPEG, PNG or WebP' : 'Unencrypted PDF files'} · Up to{' '}
+                  {formatBytes(pdfLimits.fileBytes)} per file
                 </p>
                 <button
                   className="action secondary"
@@ -610,7 +622,7 @@ export function PdfWorkspace({ tool }: { tool: Tool }) {
           <p className="muted pdf-notice">
             {images
               ? 'Image metadata is discarded. Transparent areas show the page background. JPEG sources are re-encoded at 95% quality.'
-              : 'Password-protected PDFs are unsupported. Digital signatures may become invalid. Forms, bookmarks and accessibility tags may be lost. Annotations, metadata and active content may remain. ByteTrim does not sanitize or securely redact PDFs.'}
+              : `Password-protected PDFs are unsupported. Digital signatures may become invalid. Forms, bookmarks and accessibility tags may be lost. Annotations, metadata and active content may remain. ${productName} does not sanitize or securely redact PDFs.`}
           </p>
           <details className="processing-details">
             <summary>Processing and metadata</summary>
@@ -622,8 +634,8 @@ export function PdfWorkspace({ tool }: { tool: Tool }) {
             </p>
           </details>
           <p className="muted">
-            Up to {pdfLimits.files} files · 100 MiB total input · {pdfLimits.pages} pages · 100 MiB
-            combined output
+            Up to {pdfLimits.files} files · {formatBytes(pdfLimits.inputBytes)} total input ·{' '}
+            {pdfLimits.pages} pages · {formatBytes(pdfLimits.outputBytes)} combined output
           </p>
           <div role="alert">{error && <p className="error">{error}</p>}</div>
           <div role="status">

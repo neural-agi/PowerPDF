@@ -5,9 +5,11 @@ import { ImageCompressor } from '../features/images/ImageCompressor'
 import { ImageResizer } from '../features/images/ImageResizer'
 import { ImageConverter } from '../features/images/ImageConverter'
 import { useTheme } from '../hooks/useTheme'
+import { useAndroidShell } from '../hooks/useAndroidShell'
 import { themes, parseTheme } from '../types/theme'
 import { Privacy } from './Privacy'
 import { Settings } from './Settings'
+import { androidBuild, productName } from './platform'
 import { toolGroups, tools } from './tools'
 
 const PdfWorkspace = lazy(() =>
@@ -28,6 +30,7 @@ export function App() {
   const heading = useRef<HTMLHeadingElement>(null)
   const previousRoute = useRef(route)
   const { theme, chooseTheme } = useTheme()
+  useAndroidShell(theme)
   const tool = tools.find((item) => item.path === route)
   const title = tool?.label ?? (route === 'settings' ? 'Settings and help' : 'Privacy policy')
   const group = toolGroups.find((item) => item.tools.some((entry) => entry.path === route))
@@ -41,7 +44,7 @@ export function App() {
   }, [])
 
   useEffect(() => {
-    document.title = `${title} · ByteTrim`
+    document.title = `${title} · ${productName}`
     if (previousRoute.current !== route) {
       previousRoute.current = route
       heading.current?.focus()
@@ -50,7 +53,7 @@ export function App() {
 
   return (
     <div
-      className={`shell ${collapsed ? 'sidebar-collapsed' : ''}`}
+      className={`shell${androidBuild ? ' android-shell' : ''} ${collapsed ? 'sidebar-collapsed' : ''}`}
       onDragOver={(event) => {
         if (!event.defaultPrevented && event.dataTransfer.types.includes('Files')) {
           event.preventDefault()
@@ -74,7 +77,7 @@ export function App() {
       <Sidebar route={route} collapsed={collapsed} toggle={() => setCollapsed((value) => !value)} />
       <div className="work-area">
         <header className="topbar">
-          <span className="section-label">{group?.label ?? 'ByteTrim'}</span>
+          <span className="section-label">{group?.label ?? productName}</span>
           <label className="theme-control">
             <Monitor size={17} aria-hidden="true" />
             <span className="sr-only">Theme</span>

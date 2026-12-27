@@ -1,4 +1,5 @@
 import type { ImageFormat } from '../../types/image'
+import { batchLimits } from '../../app/platform'
 import type { ImageResult } from './imageProcessing'
 import type { ImageOperation } from './imageJob'
 import { outputFilename } from '../../lib/files'
@@ -17,12 +18,7 @@ export interface QueueItem {
   valid: boolean
   targetAchieved?: boolean
 }
-export const batchLimits = {
-  files: 30,
-  inputBytes: 200 * 1024 ** 2,
-  outputBytes: 150 * 1024 ** 2,
-  concurrency: 2,
-}
+export { batchLimits }
 export function duplicateKey(file: File) {
   return JSON.stringify([file.name, file.size, file.type])
 }
