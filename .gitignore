@@ -1,0 +1,31 @@
+node_modules/
+dist/
+coverage/
+*.local
+.env*
+!.env.example
+.DS_Store
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Wrangler local state and credentials
+.wrangler/
+.dev.vars*
+
+# Android/Gradle output and local signing configuration
+.gradle/
+**/build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.mobileprovision
+*.apk
+*.aab
+*.apks
+*.idsig
+*.iml
+.idea/

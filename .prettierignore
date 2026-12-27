@@ -1,0 +1,6 @@
+dist
+coverage
+package-lock.json
+
+# Keep downloaded packages and extracted contents byte-for-byte unchanged.
+store/packages/
