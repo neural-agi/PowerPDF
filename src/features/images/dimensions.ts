@@ -1,8 +1,9 @@
 import type { Dimensions } from '../../types/image'
+import { imageLimits } from '../../app/platform'
 
-export const maxSide = 8192
-export const maxPixels = 32_000_000
-export const dimensionsLimit = 'Use up to 8,192 pixels per side and 32 megapixels total.'
+export const maxSide = imageLimits.side
+export const maxPixels = imageLimits.pixels
+export const dimensionsLimit = `Use up to ${maxSide.toLocaleString('en-US')} pixels per side and ${maxPixels / 1_000_000} megapixels total.`
 
 export function validateDimensions({ width, height }: Dimensions) {
   if (!Number.isInteger(width) || !Number.isInteger(height) || width < 1 || height < 1) {

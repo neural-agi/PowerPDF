@@ -1,4 +1,12 @@
-import { ChevronLeft, ChevronRight, LockKeyhole, ShieldCheck, Settings } from 'lucide-react'
+import {
+  ChevronLeft,
+  ChevronRight,
+  FileImage,
+  LockKeyhole,
+  ShieldCheck,
+  Settings,
+} from 'lucide-react'
+import { androidBuild, productName } from '../app/platform'
 import { toolGroups } from '../app/tools'
 
 interface SidebarProps {
@@ -11,9 +19,18 @@ export function Sidebar({ route, collapsed, toggle }: SidebarProps) {
   return (
     <aside className="sidebar">
       <div className="brand-row">
-        <a href="#/compress" className="brand" aria-label="ByteTrim home" title="ByteTrim">
-          <img src="/icons/icon-48.png" width="34" height="34" alt="" />
-          <span className="sidebar-label">ByteTrim</span>
+        <a
+          href="#/compress"
+          className="brand"
+          aria-label={`${productName} home`}
+          title={productName}
+        >
+          {androidBuild ? (
+            <FileImage size={30} aria-hidden="true" />
+          ) : (
+            <img src="/icons/icon-48.png" width="34" height="34" alt="" />
+          )}
+          <span className="sidebar-label">{productName}</span>
         </a>
         <button
           type="button"

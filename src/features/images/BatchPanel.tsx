@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
+import { exportPrefix } from '../../app/platform'
+import { ExportActions } from '../../components/ExportActions'
 import { useObjectUrl } from '../../hooks/useObjectUrl'
 import { formatBytes, percentageReduction } from '../../lib/files'
 import { batchLimits, type QueueItem } from './batchQueue'
@@ -23,10 +25,15 @@ function QueueRow({ item, remove }: { item: QueueItem; remove: () => void }) {
       </div>
       <span className="queue-status">{item.status}</span>
       <div className="file-actions">
-        {url && (
-          <a className="action secondary" href={url} download={item.outputName}>
+        {item.result && item.outputName && (
+          <ExportActions
+            blob={item.result.blob}
+            url={url}
+            name={item.outputName}
+            className="action secondary"
+          >
             Download
-          </a>
+          </ExportActions>
         )}
         <button
           type="button"
@@ -167,10 +174,15 @@ export function BatchPanel({
           >
             Create ZIP
           </button>
-          {zipUrl && (
-            <a className="action primary" href={zipUrl} download="bytetrim-results.zip">
+          {archive?.items === items && (
+            <ExportActions
+              blob={archive.blob}
+              url={zipUrl}
+              name={`${exportPrefix}-results.zip`}
+              className="action primary"
+            >
               Download ZIP
-            </a>
+            </ExportActions>
           )}
         </div>
         {progress !== undefined && <p role="status">Generating ZIP · {Math.floor(progress)}%</p>}

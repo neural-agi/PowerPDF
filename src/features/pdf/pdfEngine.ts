@@ -9,17 +9,12 @@ import {
   rectangle,
   rgb,
 } from 'pdf-lib'
+import { exportPrefix, pdfLimits, productName } from '../../app/platform'
+import { formatBytes } from '../../lib/files'
 import type { Dimensions } from '../../types/image'
 import { uniqueOutputName } from '../images/batchQueue'
 
-export const pdfLimits = {
-  files: 20,
-  fileBytes: 50 * 1024 ** 2,
-  inputBytes: 100 * 1024 ** 2,
-  pages: 300,
-  outputBytes: 100 * 1024 ** 2,
-  imagePixels: 64_000_000,
-}
+export { pdfLimits }
 export interface PdfSource {
   id: string
   file: File
@@ -34,7 +29,9 @@ export interface PdfOutput {
 export function checkInputLimits(files: File[], pages = 0) {
   if (files.length > pdfLimits.files) throw new Error(`Choose up to ${pdfLimits.files} files.`)
   if (files.reduce((sum, file) => sum + file.size, 0) > pdfLimits.inputBytes) {
-    throw new Error('Total input exceeds 100 MiB. Remove files and try again.')
+    throw new Error(
+      `Total input exceeds ${formatBytes(pdfLimits.inputBytes)}. Remove files and try again.`,
+    )
   }
   if (pages > pdfLimits.pages) throw new Error(`Use up to ${pdfLimits.pages} pages in total.`)
 }
@@ -47,7 +44,8 @@ export async function yieldPdf(signal?: AbortSignal) {
 
 export async function loadPdf(file: File, signal?: AbortSignal) {
   if (!file.size) throw new Error('This file is empty.')
-  if (file.size > pdfLimits.fileBytes) throw new Error('Choose a PDF no larger than 50 MiB.')
+  if (file.size > pdfLimits.fileBytes)
+    throw new Error(`Choose a PDF no larger than ${formatBytes(pdfLimits.fileBytes)}.`)
   if (
     !new TextDecoder()
       .decode(await file.slice(0, 8).arrayBuffer())
@@ -91,7 +89,7 @@ export async function loadPdf(file: File, signal?: AbortSignal) {
   }
 }
 
-export function pdfFilename(value: string, fallback = 'bytetrim') {
+export function pdfFilename(value: string, fallback = exportPrefix) {
   const stem =
     value
       .trim()
@@ -146,12 +144,12 @@ export async function serializePdf(
   signal?: AbortSignal,
 ): Promise<PdfOutput> {
   await yieldPdf(signal)
-  pdf.setProducer('ByteTrim')
-  pdf.setCreator('ByteTrim')
+  pdf.setProducer(productName)
+  pdf.setCreator(productName)
   const bytes = await pdf.save({ objectsPerTick: 25, addDefaultPage: false })
   signal?.throwIfAborted()
   if (bytes.byteLength > pdfLimits.outputBytes)
-    throw new Error('Output exceeds 100 MiB. Process fewer pages.')
+    throw new Error(`Output exceeds ${formatBytes(pdfLimits.outputBytes)}. Process fewer pages.`)
   return {
     name: pdfFilename(name),
     blob: new Blob([new Uint8Array(bytes)], { type: 'application/pdf' }),
@@ -223,7 +221,9 @@ export async function splitPdf(
     const output = await extractPages(pdf, group, filename, signal)
     retained += output.blob.size
     if (retained > pdfLimits.outputBytes)
-      throw new Error('Combined outputs exceed 100 MiB. Extract fewer pages.')
+      throw new Error(
+        `Combined outputs exceed ${formatBytes(pdfLimits.outputBytes)}. Extract fewer pages.`,
+      )
     outputs.push(output)
   }
   return outputs
@@ -294,7 +294,9 @@ export async function imagesToPdf(
     const prepared = await prepare(file, signal)
     pixels += prepared.width * prepared.height
     if (pixels > pdfLimits.imagePixels)
-      throw new Error('Use up to 64 megapixels of images in one PDF.')
+      throw new Error(
+        `Use up to ${pdfLimits.imagePixels / 1_000_000} megapixels of images in one PDF.`,
+      )
     const bytes = await prepared.blob.arrayBuffer()
     const image =
       prepared.blob.type === 'image/jpeg'

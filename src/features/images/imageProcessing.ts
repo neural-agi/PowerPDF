@@ -1,3 +1,4 @@
+import { imageLimits } from '../../app/platform'
 import {
   imageFormats,
   type Dimensions,
@@ -16,7 +17,7 @@ import { searchQuality } from './targetSize'
 
 export { imageType } from './imageHeaders'
 export const imageAccept = 'image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp'
-export const maxFileMiB = 50
+export const maxFileMiB = imageLimits.fileMiB
 const invalidImage = 'This image could not be read. It may be damaged or incomplete.'
 
 export interface OpenImage extends Dimensions {

@@ -7,6 +7,8 @@ import {
   Upload,
   type LucideIcon,
 } from 'lucide-react'
+import { androidBuild } from '../../app/platform'
+import { ExportActions } from '../../components/ExportActions'
 import { useObjectUrl } from '../../hooks/useObjectUrl'
 import { formatBytes, outputFilename, percentageReduction } from '../../lib/files'
 import { imageFormats } from '../../types/image'
@@ -112,7 +114,11 @@ function SourceImage({ state, outputUrl }: { state: ImageWorkspaceState; outputU
                 <ImagePlus size={26} aria-hidden="true" />
               </div>
               <p className="drop-title">
-                {state.items.length ? 'Add images to the queue' : 'Drop one or more images'}
+                {state.items.length
+                  ? 'Add images to the queue'
+                  : androidBuild
+                    ? 'Choose one or more images'
+                    : 'Drop one or more images'}
               </p>
               <p className="muted" id="file-formats">
                 PNG, JPEG or WebP · Up to {maxFileMiB} MiB each
@@ -209,16 +215,15 @@ function Result({
         {result.quality !== undefined && ` · ${result.quality}% quality`}
       </p>
       {isLarger && <p className="muted">The output is larger than the original.</p>}
-      {url && (
-        <a
-          className="action primary full-width"
-          href={url}
-          download={outputFilename(image.file.name, result.format, suffix)}
-        >
-          <ArrowDownToLine size={18} aria-hidden="true" /> Download{' '}
-          {imageFormats[result.format].label}
-        </a>
-      )}
+      <ExportActions
+        blob={result.blob}
+        url={url}
+        name={outputFilename(image.file.name, result.format, suffix)}
+        className="action primary full-width"
+      >
+        <ArrowDownToLine size={18} aria-hidden="true" /> Download{' '}
+        {imageFormats[result.format].label}
+      </ExportActions>
     </div>
   )
 }
@@ -298,7 +303,11 @@ export function ImageWorkspace({
             <div className={result ? 'sr-only' : 'muted'} role="status">
               {busy === 'processing' && 'Processing image…'}
               {busy !== 'processing' &&
-                (result ? 'Output ready to download.' : 'Your processed image will appear here.')}
+                (result
+                  ? androidBuild
+                    ? 'Output ready to save or share.'
+                    : 'Output ready to download.'
+                  : 'Your processed image will appear here.')}
             </div>
             {image && result && (
               <Result image={image} result={result} suffix={suffix} url={outputUrl} />
