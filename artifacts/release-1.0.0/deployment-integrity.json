@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-20T13:34:27.194Z",
+  "url": "https://e4c87f0e.bytetrim.pages.dev/",
+  "files": [
+    {
+      "path": "NOTICE.txt",
+      "localBytes": 4655,
+      "localSHA256": "7581cbe7b58cc205d0cb0daa9b3d2f425f691db09bc323f4501ee3f9c140c81d",
+      "status": 200,
+      "bytes": 4655,
+      "sha256": "7581cbe7b58cc205d0cb0daa9b3d2f425f691db09bc323f4501ee3f9c140c81d",
+      "match": true
+    },
+    {
+      "path": "THIRD_PARTY_LICENSES.md",
+      "localBytes": 45603,
+      "localSHA256": "545926d9655b389a65ff32a62939450154e16c25c085bdad0d5d5f94f3169d06",
+      "status": 200,
+      "bytes": 45603,
+      "sha256": "545926d9655b389a65ff32a62939450154e16c25c085bdad0d5d5f94f3169d06",
+      "match": true
+    },
+    {
+      "path": "favicon.ico",
+      "localBytes": 3088,
+      "localSHA256": "8516e476a8d3e2eedcfc240555a23293f9a876302ed4db10fa8c9941b055fb23",
+      "status": 200,
+      "bytes": 3088,
+      "sha256": "8516e476a8d3e2eedcfc240555a23293f9a876302ed4db10fa8c9941b055fb23",
+      "match": true
+    },
+    {
+      "path": "index.html",
+      "localBytes": 1462,
+      "localSHA256": "2843099d85bf35f621c5f386a12995e00000f1d8410e18af74dc3511238c06d1",
+      "status": 200,
+      "bytes": 1462,
+      "sha256": "2843099d85bf35f621c5f386a12995e00000f1d8410e18af74dc3511238c06d1",
+      "match": true
+    },
+    {
+      "path": "manifest.webmanifest",
+      "localBytes": 497,
+      "localSHA256": "199b18d36ed78d0d63e5a732a44fbd6e78828c147fd1205b520fc40fe70e73e3",
+      "status": 200,
+      "bytes": 497,
+      "sha256": "199b18d36ed78d0d63e5a732a44fbd6e78828c147fd1205b520fc40fe70e73e3",
+      "match": true
+    },
+    {
+      "path": "registerSW.js",
+      "localBytes": 134,
+      "localSHA256": "9742073ef7fc795e7673d98f272992843298426a0ffd8cb3507784df5143608b",
+      "status": 200,
+      "bytes": 134,
+      "sha256": "9742073ef7fc795e7673d98f272992843298426a0ffd8cb3507784df5143608b",
+      "match": true
+    },
+    {
+      "path": "sw.js",
+      "localBytes": 2265,
+      "localSHA256": "a4b1c98a98335fef8970c4754bd6739389bb75a0e927150aefef54a0955969c0",
+      "status": 200,
+      "bytes": 2265,
+      "sha256": "a4b1c98a98335fef8970c4754bd6739389bb75a0e927150aefef54a0955969c0",
+      "match": true
+    },
+    {
+      "path": "workbox-9c191d2f.js",
+      "localBytes": 15112,
+      "localSHA256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37",
+      "status": 200,
+      "bytes": 15112,
+      "sha256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37",
+      "match": true
+    },
+    {
+      "path": "icons/icon-1024.png",
+      "localBytes": 6897,
+      "localSHA256": "286daf0f2e1791ddddda432d6b54a3832b450141e459d1f2e7b0d4847100ee86",
+      "status": 200,
+      "bytes": 6897,
+      "sha256": "286daf0f2e1791ddddda432d6b54a3832b450141e459d1f2e7b0d4847100ee86",
+      "match": true
+    },
+    {
+      "path": "icons/icon-16.png",
+      "localBytes": 582,
+      "localSHA256": "2544598752dbcf2acbdc99603f6ab0c896053b41026979e4ea1a0601e5fbed0f",
+      "status": 200,
+      "bytes": 582,
+      "sha256": "2544598752dbcf2acbdc99603f6ab0c896053b41026979e4ea1a0601e5fbed0f",
+      "match": true
+    },
+    {
+      "path": "icons/icon-180.png",
+      "localBytes": 4074,
+      "localSHA256": "179c9c049dab523dd117151a86669aea7432d558da3474af594588804a1bc514",
+      "status": 200,
+      "bytes": 4074,
+      "sha256": "179c9c049dab523dd117151a86669aea7432d558da3474af594588804a1bc514",
+      "match": true
+    },
+    {
+      "path": "icons/icon-192.png",
+      "localBytes": 4099,
+      "localSHA256": "0b84593a27c177598678db8fb7b229865115031bf493dfa7238c5e1da5ec04b1",
+      "status": 200,
+      "bytes": 4099,
+      "sha256": "0b84593a27c177598678db8fb7b229865115031bf493dfa7238c5e1da5ec04b1",
+      "match": true
+    },
+    {
+      "path": "icons/icon-32.png",
+      "localBytes": 1042,
+      "localSHA256": "8c1c918ad08580e6047bc004328a251e183d962ae0ff887420d995dab93d0a0c",
+      "status": 200,
+      "bytes": 1042,
+      "sha256": "8c1c918ad08580e6047bc004328a251e183d962ae0ff887420d995dab93d0a0c",
+      "match": true
+    },
+    {
+      "path": "icons/icon-48.png",
+      "localBytes": 1451,
+      "localSHA256": "84379d23582fe34494170f5cd005e7dbf288c43ac7185c72a31834238a988261",
+      "status": 200,
+      "bytes": 1451,
+      "sha256": "84379d23582fe34494170f5cd005e7dbf288c43ac7185c72a31834238a988261",
+      "match": true
+    },
+    {
+      "path": "icons/icon-512.png",
+      "localBytes": 10196,
+      "localSHA256": "846739eca2b7099ddf2b87cacbcfb2e20a94781cabf0d050788191527f1d7f97",
+      "status": 200,
+      "bytes": 10196,
+      "sha256": "846739eca2b7099ddf2b87cacbcfb2e20a94781cabf0d050788191527f1d7f97",
+      "match": true
+    },
+    {
+      "path": "icons/maskable-512.png",
+      "localBytes": 2663,
+      "localSHA256": "6348a9fc8175dfb2e0de3b718b2fb9eb14a05953268119eb5ef4eb38cb37eb34",
+      "status": 200,
+      "bytes": 2663,
+      "sha256": "6348a9fc8175dfb2e0de3b718b2fb9eb14a05953268119eb5ef4eb38cb37eb34",
+      "match": true
+    },
+    {
+      "path": "assets/PdfWorkspace-C2qXBo6B.js",
+      "localBytes": 436978,
+      "localSHA256": "bf8b84ed92c71bf8939003e93ac495127882eee12920e015e31f4125f91fced0",
+      "status": 200,
+      "bytes": 436978,
+      "sha256": "bf8b84ed92c71bf8939003e93ac495127882eee12920e015e31f4125f91fced0",
+      "match": true
+    },
+    {
+      "path": "assets/image.worker-BU-q2bjR.js",
+      "localBytes": 6809,
+      "localSHA256": "139ea94e820906443377d18a9af14e2ada843481531a7821e7ac133760fdce6d",
+      "status": 200,
+      "bytes": 6809,
+      "sha256": "139ea94e820906443377d18a9af14e2ada843481531a7821e7ac133760fdce6d",
+      "match": true
+    },
+    {
+      "path": "assets/index-0R0oe7f8.css",
+      "localBytes": 27929,
+      "localSHA256": "6bafe0d7758b7cab264ec2afd36988e3b85a34ba28ccae132edc2a161b66a92a",
+      "status": 200,
+      "bytes": 27929,
+      "sha256": "6bafe0d7758b7cab264ec2afd36988e3b85a34ba28ccae132edc2a161b66a92a",
+      "match": true
+    },
+    {
+      "path": "assets/index-qrNVMefa.js",
+      "localBytes": 370519,
+      "localSHA256": "a3b1df1a0be081d955f6c6a8922e7709d68edf8185f4fbf28173ae544bfb3c84",
+      "status": 200,
+      "bytes": 370519,
+      "sha256": "a3b1df1a0be081d955f6c6a8922e7709d68edf8185f4fbf28173ae544bfb3c84",
+      "match": true
+    }
+  ],
+  "connectionFailures": [],
+  "status": 200
+}

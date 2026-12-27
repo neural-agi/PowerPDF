@@ -1,0 +1,14 @@
+[
+  {
+    "width": 1366,
+    "theme": "light",
+    "scope": "settings confirmation",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "scope": "settings confirmation",
+    "violations": []
+  }
+]

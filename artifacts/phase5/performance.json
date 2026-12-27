@@ -1,0 +1,64 @@
+{
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M5",
+    "ramGiB": 24,
+    "node": "v26.5.0",
+    "chrome": "159.0.8154.110",
+    "source": "Local Vite production preview over loopback HTTP"
+  },
+  "bundles": [
+    {
+      "name": "PdfWorkspace-BmCIjbYF.js",
+      "bytes": 436988,
+      "gzipBytes": 180705
+    },
+    {
+      "name": "image.worker-BU-q2bjR.js",
+      "bytes": 6809,
+      "gzipBytes": 2808
+    },
+    {
+      "name": "index-Cr_IyEy4.css",
+      "bytes": 28061,
+      "gzipBytes": 5825
+    },
+    {
+      "name": "index-DJb-spxA.js",
+      "bytes": 370551,
+      "gzipBytes": 113748
+    }
+  ],
+  "navigationToHeadingMs": 99,
+  "initialPdfModuleInPageResources": false,
+  "cachedUrls": [
+    "http://127.0.0.1:4273/registerSW.js?__WB_REVISION__=1872c500de691dce40960bb85481de07",
+    "http://127.0.0.1:4273/manifest.webmanifest?__WB_REVISION__=1d959cb9fc05648068445be565810873",
+    "http://127.0.0.1:4273/index.html?__WB_REVISION__=ddf6202dac7553e7aa6c736294bf61ee",
+    "http://127.0.0.1:4273/favicon.ico?__WB_REVISION__=037ca1ddbfa3dc1ea0d32a31b954c01a",
+    "http://127.0.0.1:4273/icons/maskable-512.png?__WB_REVISION__=67aa3bbc1290f3ed00e7e6dc2ed2294f",
+    "http://127.0.0.1:4273/icons/icon-512.png?__WB_REVISION__=5ba51065eb683365b34127d3af3fbb26",
+    "http://127.0.0.1:4273/icons/icon-48.png?__WB_REVISION__=02a03f2f446ed5cb11337a25aa987e62",
+    "http://127.0.0.1:4273/icons/icon-32.png?__WB_REVISION__=07447a50c375330819a69b603b8c30e4",
+    "http://127.0.0.1:4273/icons/icon-192.png?__WB_REVISION__=dd01f595285f64a3a212f20532b0ddc4",
+    "http://127.0.0.1:4273/icons/icon-180.png?__WB_REVISION__=ec88293f03ecda80297c81ec641c41f1",
+    "http://127.0.0.1:4273/icons/icon-16.png?__WB_REVISION__=dfda58994defb3f2b4ef2f28a381fe4e",
+    "http://127.0.0.1:4273/icons/icon-1024.png?__WB_REVISION__=aa3fe4fc10b2b855f90f1a0e29823e81",
+    "http://127.0.0.1:4273/assets/index-DJb-spxA.js",
+    "http://127.0.0.1:4273/assets/index-Cr_IyEy4.css",
+    "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js",
+    "http://127.0.0.1:4273/assets/PdfWorkspace-BmCIjbYF.js"
+  ],
+  "pdfModuleInPageResourcesAfterNavigation": true,
+  "heapBeforeRepeatedOperations": 4479640,
+  "heapAfter18Operations": 6622060,
+  "resourcesAfter36Operations": {
+    "activeObjectUrls": 0,
+    "activeWorkers": 0,
+    "maxConcurrentWorkers": 1
+  },
+  "heapAfterRepeatedOperations": 7243616,
+  "errors": [],
+  "nonlocalRequests": []
+}

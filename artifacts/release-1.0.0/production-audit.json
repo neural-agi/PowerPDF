@@ -1,0 +1,823 @@
+{
+  "url": "https://bytetrim.pages.dev",
+  "version": "1.0.0",
+  "date": "2026-12-20T13:34:05.238Z",
+  "browser": "159.0.8154.110",
+  "platform": "darwin",
+  "arch": "arm64",
+  "screens": [
+    {
+      "route": "compress",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "filename": "compress-1920x1080-light.png",
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "filename": "compress-1920x1080-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "filename": "compress-1366x768-light.png",
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "filename": "compress-1366x768-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "filename": "compress-390x844-light.png",
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "filename": "compress-390x844-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "filename": "resize-1920x1080-light.png",
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "filename": "resize-1920x1080-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "filename": "resize-1366x768-light.png",
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "filename": "resize-1366x768-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "filename": "resize-390x844-light.png",
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "filename": "resize-390x844-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "filename": "convert-1920x1080-light.png",
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "filename": "convert-1920x1080-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "filename": "convert-1366x768-light.png",
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "filename": "convert-1366x768-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "filename": "convert-390x844-light.png",
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "filename": "convert-390x844-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "filename": "merge-pdf-1920x1080-light.png",
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "filename": "merge-pdf-1920x1080-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "filename": "merge-pdf-1366x768-light.png",
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "filename": "merge-pdf-1366x768-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "filename": "merge-pdf-390x844-light.png",
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "filename": "merge-pdf-390x844-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "filename": "split-pdf-1920x1080-light.png",
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "filename": "split-pdf-1920x1080-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "filename": "split-pdf-1366x768-light.png",
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "filename": "split-pdf-1366x768-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "filename": "split-pdf-390x844-light.png",
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "filename": "split-pdf-390x844-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "filename": "images-to-pdf-1920x1080-light.png",
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "filename": "images-to-pdf-1920x1080-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "filename": "images-to-pdf-1366x768-light.png",
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "filename": "images-to-pdf-1366x768-dark.png",
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "filename": "images-to-pdf-390x844-light.png",
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "filename": "images-to-pdf-390x844-dark.png",
+      "overflow": false
+    }
+  ],
+  "axe": [
+    {
+      "route": "compress",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "compress",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "resize",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "resize",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "convert",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "convert",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "split-pdf",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "split-pdf",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "dark",
+      "violations": []
+    }
+  ],
+  "downloads": [
+    {
+      "route": "compress",
+      "filename": "sample-compressed.jpg",
+      "bytes": 15464
+    },
+    {
+      "route": "resize",
+      "filename": "sample-resized.png",
+      "bytes": 12567
+    },
+    {
+      "route": "convert",
+      "filename": "sample-converted.png",
+      "bytes": 23904
+    },
+    {
+      "route": "merge-pdf",
+      "filename": "merged.pdf",
+      "bytes": 542,
+      "pages": 2
+    },
+    {
+      "route": "split-pdf",
+      "filename": "extracted.pdf",
+      "bytes": 542,
+      "pages": 2
+    },
+    {
+      "route": "images-to-pdf",
+      "filename": "images.pdf",
+      "bytes": 79308,
+      "pages": 3
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/index-qrNVMefa.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/index-0R0oe7f8.css"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/registerSW.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/manifest.webmanifest"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-48.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/sw.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-192.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/workbox-9c191d2f.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/registerSW.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/manifest.webmanifest"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/index.html"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/favicon.ico"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/THIRD_PARTY_LICENSES.md"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/NOTICE.txt"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/maskable-512.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-512.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-48.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-32.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-192.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-180.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-16.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-1024.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/index-qrNVMefa.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/index-0R0oe7f8.css"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/PdfWorkspace-C2qXBo6B.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/manifest.webmanifest"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/NOTICE.txt"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/THIRD_PARTY_LICENSES.md"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-192.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-512.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/maskable-512.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-32.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-180.png"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/caaacc09-2555-4178-9ffb-4ff6837dc3d8"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/64503e78-1496-4ad8-b65b-3eafe9c596e6"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/0c320149-1505-4dc3-b14c-0a732b80726e"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/7336ced3-3955-46a3-af35-8699cb233882"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/d0fea7ce-c56a-4015-8a9a-21f49e38d849"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/47085d1b-188e-4c95-be9b-69ec80ad2e8e"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/PdfWorkspace-C2qXBo6B.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/72afdf34-8bf3-4c32-95fa-ecc97f86814a"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/d87a4256-c705-4e10-a766-611082515f08"
+    },
+    {
+      "method": "GET",
+      "url": "blob:https://bytetrim.pages.dev/5bc1faa3-03af-40d5-b34e-b83bc1ed9ab1"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/index-qrNVMefa.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/assets/index-0R0oe7f8.css"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/registerSW.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/manifest.webmanifest"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-48.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://bytetrim.pages.dev/icons/icon-192.png"
+    }
+  ],
+  "httpErrors": [],
+  "httpStatus": 200,
+  "initialTiming": {
+    "responseEnd": 537.6000000014901,
+    "domContentLoaded": 1205.6000000014901,
+    "load": 1206.1000000014901
+  },
+  "metadata": {
+    "title": "Image Compressor · ByteTrim",
+    "description": "Private image and PDF tools. Compress, resize, convert, merge and split files locally with ByteTrim.",
+    "language": "en",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "theme": "#18233a"
+  },
+  "installability": {
+    "installabilityErrors": []
+  },
+  "appManifest": {
+    "url": "https://bytetrim.pages.dev/manifest.webmanifest",
+    "errors": [],
+    "data": "{\"name\":\"ByteTrim\",\"short_name\":\"ByteTrim\",\"description\":\"A private, offline image and PDF workspace.\",\"start_url\":\"/\",\"display\":\"standalone\",\"background_color\":\"#f4f6fa\",\"theme_color\":\"#18233a\",\"lang\":\"en\",\"scope\":\"/\",\"id\":\"/\",\"icons\":[{\"src\":\"/icons/icon-192.png\",\"sizes\":\"192x192\",\"type\":\"image/png\",\"purpose\":\"any\"},{\"src\":\"/icons/icon-512.png\",\"sizes\":\"512x512\",\"type\":\"image/png\",\"purpose\":\"any\"},{\"src\":\"/icons/maskable-512.png\",\"sizes\":\"512x512\",\"type\":\"image/png\",\"purpose\":\"maskable\"}]}\n",
+    "parsed": {
+      "scope": "https://bytetrim.pages.dev/"
+    },
+    "manifest": {
+      "backgroundColor": "rgba(244,246,250,1)",
+      "description": "A private, offline image and PDF workspace.",
+      "display": "kStandalone",
+      "icons": [
+        {
+          "url": "https://bytetrim.pages.dev/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        },
+        {
+          "url": "https://bytetrim.pages.dev/icons/icon-512.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        },
+        {
+          "url": "https://bytetrim.pages.dev/icons/maskable-512.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        }
+      ],
+      "id": "https://bytetrim.pages.dev/",
+      "name": "ByteTrim",
+      "orientation": "DEFAULT",
+      "preferRelatedApplications": false,
+      "scope": "https://bytetrim.pages.dev/",
+      "startUrl": "https://bytetrim.pages.dev/",
+      "themeColor": "rgba(24,35,58,1)"
+    }
+  },
+  "installPrompt": true,
+  "serviceWorker": {
+    "scope": "https://bytetrim.pages.dev/",
+    "state": "activated",
+    "script": "https://bytetrim.pages.dev/sw.js",
+    "cacheEntries": [
+      {
+        "name": "workbox-precache-v2-https://bytetrim.pages.dev/",
+        "urls": [
+          "https://bytetrim.pages.dev/registerSW.js?__WB_REVISION__=1872c500de691dce40960bb85481de07",
+          "https://bytetrim.pages.dev/manifest.webmanifest?__WB_REVISION__=c68b199f9f357277eb872c2adfbc6698",
+          "https://bytetrim.pages.dev/index.html?__WB_REVISION__=8e437f2b010ebb18723f9464b15a5366",
+          "https://bytetrim.pages.dev/favicon.ico?__WB_REVISION__=5d5d3e5cd39469b0b1d57cde8c8c9f5d",
+          "https://bytetrim.pages.dev/THIRD_PARTY_LICENSES.md?__WB_REVISION__=1690d1f0d0f47feda3ea29bdda3cda3e",
+          "https://bytetrim.pages.dev/NOTICE.txt?__WB_REVISION__=b212bd141b6e2f07edd641caa5aba566",
+          "https://bytetrim.pages.dev/icons/maskable-512.png?__WB_REVISION__=c42943812ef89728ce861e040b27ffeb",
+          "https://bytetrim.pages.dev/icons/icon-512.png?__WB_REVISION__=58edbb5a2b44f39c63636f05bbbd56ad",
+          "https://bytetrim.pages.dev/icons/icon-48.png?__WB_REVISION__=d8382fb10751eb81d20a52da1625693a",
+          "https://bytetrim.pages.dev/icons/icon-32.png?__WB_REVISION__=d79b1023386afdf59835b4800b65199c",
+          "https://bytetrim.pages.dev/icons/icon-192.png?__WB_REVISION__=4df4b99e41a42379c627c4eda442e91b",
+          "https://bytetrim.pages.dev/icons/icon-180.png?__WB_REVISION__=0f9149847c70def45d61d955e8f6d27f",
+          "https://bytetrim.pages.dev/icons/icon-16.png?__WB_REVISION__=620ddcad1886a9da09ccb39d66efe4c7",
+          "https://bytetrim.pages.dev/icons/icon-1024.png?__WB_REVISION__=1da714d9fb1d271a223aef5cfc1b20ac",
+          "https://bytetrim.pages.dev/assets/index-qrNVMefa.js",
+          "https://bytetrim.pages.dev/assets/index-0R0oe7f8.css",
+          "https://bytetrim.pages.dev/assets/image.worker-BU-q2bjR.js",
+          "https://bytetrim.pages.dev/assets/PdfWorkspace-C2qXBo6B.js"
+        ]
+      }
+    ]
+  },
+  "manifest": {
+    "name": "ByteTrim",
+    "short_name": "ByteTrim",
+    "description": "A private, offline image and PDF workspace.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f4f6fa",
+    "theme_color": "#18233a",
+    "lang": "en",
+    "scope": "/",
+    "id": "/",
+    "icons": [
+      {
+        "src": "/icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/icons/maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      }
+    ]
+  },
+  "licenseNotices": [
+    {
+      "path": "/NOTICE.txt",
+      "status": 200,
+      "bytes": 4655
+    },
+    {
+      "path": "/THIRD_PARTY_LICENSES.md",
+      "status": 200,
+      "bytes": 45603
+    }
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 4099
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 10196
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 2663
+    },
+    {
+      "src": "/favicon.ico",
+      "status": 200,
+      "type": "image/vnd.microsoft.icon",
+      "bytes": 3088
+    },
+    {
+      "src": "/icons/icon-32.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1042
+    },
+    {
+      "src": "/icons/icon-180.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 4074
+    }
+  ],
+  "privacy": {
+    "url": "https://bytetrim.pages.dev/#/privacy",
+    "text": "Privacy policy\nFiles and downloads\n\nByteTrim processes images and PDF documents in your browser. It does not upload your files, file names or results. Source files, image thumbnails, results and ZIP archives are held in memory while the tool is open. When you download a result, your browser saves it to your device.\n\nPDF content and metadata\n\nPDF tools create new files and leave originals intact. New documents use ByteTrim producer and creator metadata and creation timestamps. Merge and split do not copy the source document title, author, subject, keywords or document-level XMP. Copied pages may retain metadata inside resources and annotations. Password-protected PDFs are unsupported. ByteTrim does not sanitize PDFs or provide secure redaction. Embedded active content may remain, and ByteTrim does not execute it. Digital signatures, forms, bookmarks, accessibility tags and other advanced features may be lost or become unusable. Image-to-PDF exports discard source image metadata.\n\nBrowser storage\n\nByteTrim stores your theme preference in local storage. The service worker caches application assets for offline use. It does not cache the files you open or the output files you create.\n\nConnections and tracking\n\nByteTrim has no accounts, advertising, analytics or telemetry. When you open or update the hosted app, your browser requests application assets from the hosting provider. The provider may process standard connection information, such as your IP address, to deliver those assets.",
+    "offlineFromServiceWorker": true
+  },
+  "unexpectedRequests": []
+}

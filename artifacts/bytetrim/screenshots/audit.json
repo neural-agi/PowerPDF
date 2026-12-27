@@ -1,0 +1,455 @@
+{
+  "stage": "after",
+  "browser": "159.0.8154.110",
+  "screens": [
+    {
+      "route": "compress",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "compress",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "requests": [
+    ["GET", "http://127.0.0.1:4273/"],
+    ["GET", "http://127.0.0.1:4273/assets/index-D1VuFD2T.js"],
+    ["GET", "http://127.0.0.1:4273/assets/index-Cr_IyEy4.css"],
+    ["GET", "http://127.0.0.1:4273/registerSW.js"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-48.png"],
+    ["GET", "http://127.0.0.1:4273/sw.js"],
+    ["GET", "http://127.0.0.1:4273/workbox-9c191d2f.js"],
+    ["GET", "http://127.0.0.1:4273/registerSW.js"],
+    ["GET", "http://127.0.0.1:4273/manifest.webmanifest"],
+    ["GET", "http://127.0.0.1:4273/index.html"],
+    ["GET", "http://127.0.0.1:4273/favicon.ico"],
+    ["GET", "http://127.0.0.1:4273/icons/maskable-512.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-512.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-48.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-32.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-192.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-180.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-16.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-1024.png"],
+    ["GET", "blob:http://127.0.0.1:4273/2c82af45-c1c6-4e74-97c4-03276af6307d"],
+    ["GET", "http://127.0.0.1:4273/assets/index-D1VuFD2T.js"],
+    ["GET", "http://127.0.0.1:4273/assets/index-Cr_IyEy4.css"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/PdfWorkspace-DzsbycB2.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/797ec054-a24a-4fd3-987f-beadbec921a6"],
+    ["GET", "blob:http://127.0.0.1:4273/9f3b1ded-107f-46c9-b24d-3378a19e85eb"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/42764476-9803-489d-ba5d-344e9b00707d"],
+    ["GET", "blob:http://127.0.0.1:4273/8f70ae07-c9f2-4321-8976-6555e0003005"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/8d23a2bf-3dec-45c5-9773-b94e92671aff"],
+    ["GET", "http://127.0.0.1:4273/assets/PdfWorkspace-DzsbycB2.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/1429c82c-c565-41e1-87ce-3d5c74d486e5"],
+    ["GET", "blob:http://127.0.0.1:4273/5227887c-8d34-4b8f-9a17-7e07ee622041"],
+    ["GET", "blob:http://127.0.0.1:4273/0ced358a-f6dd-4052-99e6-3fd839840760"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/28d67c87-cb6d-4ce1-bd55-f52e2065aa10"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/cbcd38d1-037e-4b14-92b1-6eaa3cb4223e"],
+    ["GET", "blob:http://127.0.0.1:4273/22c536f3-8c44-4b81-899c-52511c8c9262"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/c4a7035e-93c4-4da0-9c45-6410ae1d4984"],
+    ["GET", "blob:http://127.0.0.1:4273/5e263f8a-04c1-40a8-aa8b-52b5f1c043ab"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/d5ae303b-33e2-4b84-888d-40b24752cd61"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/52a5c56c-388a-451e-b767-8b998797051a"],
+    ["GET", "blob:http://127.0.0.1:4273/d6deb740-fe37-4950-b861-2d895fb9012f"],
+    ["GET", "blob:http://127.0.0.1:4273/4dfb00c2-4b7c-4c09-abd2-41ca2fe591c4"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/38e790be-4a07-48c8-9ea7-da187e1de23a"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/0f374573-eb5e-4534-af1e-4aa0435bb2ad"],
+    ["GET", "blob:http://127.0.0.1:4273/bfb186a9-5ab7-48e7-ad17-329c472e047e"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/7911295f-3fa3-41e2-b35d-85f94bca554d"],
+    ["GET", "blob:http://127.0.0.1:4273/6ad0a4ca-107a-40dd-aea3-cc169da4cf90"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/17342d3d-551f-4e8f-b5f2-5a85b35c4840"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/cb84fdfa-fb77-4c51-8a03-e559ca3a4590"],
+    ["GET", "blob:http://127.0.0.1:4273/bd46e636-2243-43a7-a8d4-f93b85e6b50c"],
+    ["GET", "blob:http://127.0.0.1:4273/226b8524-100c-494f-acb3-e58847e9b351"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/f1e5f850-eb0a-4ea5-abf9-01867f10adc2"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/dbe7041a-6583-4b7d-ac6a-24213d41652a"],
+    ["GET", "blob:http://127.0.0.1:4273/6f6283c7-61bc-42de-b182-6074920e9255"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/e0abafe8-9b44-4917-8bd5-280a556cb3d7"],
+    ["GET", "blob:http://127.0.0.1:4273/9d830ff8-9842-45db-a471-de77514c4ab1"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/c9e295f8-4c92-40dd-a0d8-1802de7deb84"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/f126236d-c26e-4f4b-9fe7-96cadb3d5c80"],
+    ["GET", "blob:http://127.0.0.1:4273/8e181394-aae0-4c33-8270-87d84139f719"],
+    ["GET", "blob:http://127.0.0.1:4273/b7e0d33c-6566-4c9e-8040-1f62b8f24a76"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/8bcae2ea-9c37-4870-b412-dc4789ad0165"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/14b13580-48ea-4122-a7c5-4d6f389becdb"],
+    ["GET", "blob:http://127.0.0.1:4273/d5da1f01-fd76-4b13-99e0-95552095e340"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/a860d7b9-1768-452e-876d-9d0b3ce4c3a8"],
+    ["GET", "blob:http://127.0.0.1:4273/b4809673-e208-4c11-b2a2-7fcb7c0522e5"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/80585ef3-42e1-4879-956a-86c67dfaa080"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/06b9b0b4-a325-4219-ab93-fe9d92ba2f3f"],
+    ["GET", "blob:http://127.0.0.1:4273/fcfa2c42-d780-407b-81e5-64c37fb27cad"],
+    ["GET", "blob:http://127.0.0.1:4273/d6047c6a-ad5a-4543-a012-28c3a4678643"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/ac1ad971-08c8-4bd4-9190-6633ff314eda"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/c2521f3e-4bbb-47ab-9a7c-d56a529cc52a"],
+    ["GET", "blob:http://127.0.0.1:4273/8ab8f90f-af57-4dc8-87ed-f4a5a647e72b"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/2115a690-8504-4792-b21e-fc4dba696a9e"],
+    ["GET", "blob:http://127.0.0.1:4273/20a0190a-b144-4677-b272-379bca15662b"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/aa3d51eb-687f-4e4c-8df4-e9b3e6752e6d"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/c8f07124-4272-424d-968f-1808589389a1"],
+    ["GET", "blob:http://127.0.0.1:4273/23f30100-13b3-45e3-b31f-fbf0b6c6b59d"],
+    ["GET", "blob:http://127.0.0.1:4273/113cbc36-6340-4ad3-bc54-352744a3a8a6"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"]
+  ],
+  "axe": [
+    {
+      "route": "compress",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "resize",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "convert",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "split-pdf",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "route": "compress",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "resize",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "convert",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "split-pdf",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "dark",
+      "violations": []
+    }
+  ]
+}

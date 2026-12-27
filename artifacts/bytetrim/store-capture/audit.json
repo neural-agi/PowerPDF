@@ -1,0 +1,94 @@
+{
+  "stage": "after",
+  "browser": "159.0.8154.110",
+  "screens": [
+    {
+      "route": "compress",
+      "theme": "light",
+      "width": 1920,
+      "height": 1440,
+      "overflow": false
+    },
+    {
+      "route": "resize",
+      "theme": "light",
+      "width": 1920,
+      "height": 1440,
+      "overflow": false
+    },
+    {
+      "route": "convert",
+      "theme": "light",
+      "width": 1920,
+      "height": 1440,
+      "overflow": false
+    },
+    {
+      "route": "merge-pdf",
+      "theme": "light",
+      "width": 1920,
+      "height": 1440,
+      "overflow": false
+    },
+    {
+      "route": "split-pdf",
+      "theme": "light",
+      "width": 1920,
+      "height": 1440,
+      "overflow": false
+    },
+    {
+      "route": "images-to-pdf",
+      "theme": "light",
+      "width": 1920,
+      "height": 1440,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "requests": [
+    ["GET", "http://127.0.0.1:4273/"],
+    ["GET", "http://127.0.0.1:4273/assets/index-D1VuFD2T.js"],
+    ["GET", "http://127.0.0.1:4273/assets/index-Cr_IyEy4.css"],
+    ["GET", "http://127.0.0.1:4273/registerSW.js"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-48.png"],
+    ["GET", "http://127.0.0.1:4273/sw.js"],
+    ["GET", "http://127.0.0.1:4273/workbox-9c191d2f.js"],
+    ["GET", "http://127.0.0.1:4273/registerSW.js"],
+    ["GET", "http://127.0.0.1:4273/manifest.webmanifest"],
+    ["GET", "http://127.0.0.1:4273/index.html"],
+    ["GET", "http://127.0.0.1:4273/favicon.ico"],
+    ["GET", "http://127.0.0.1:4273/icons/maskable-512.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-512.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-48.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-32.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-192.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-180.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-16.png"],
+    ["GET", "http://127.0.0.1:4273/icons/icon-1024.png"],
+    ["GET", "http://127.0.0.1:4273/assets/index-D1VuFD2T.js"],
+    ["GET", "http://127.0.0.1:4273/assets/index-Cr_IyEy4.css"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/PdfWorkspace-DzsbycB2.js"],
+    ["GET", "blob:http://127.0.0.1:4273/38a374fa-6e9a-4ea1-8ba1-dc91760c0a10"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/3f78fad8-5d47-4db9-b6e3-1defe5cfada6"],
+    ["GET", "blob:http://127.0.0.1:4273/dd4b9919-52a9-4fdb-ab72-87f007524aaa"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/c9e2a473-aa26-4ffa-abc2-7304ea5bbe46"],
+    ["GET", "blob:http://127.0.0.1:4273/86767ac7-5326-4e47-b699-5a2365b7e5c0"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/2396c586-c92c-4171-9fe8-9a8d6130ace9"],
+    ["GET", "http://127.0.0.1:4273/assets/PdfWorkspace-DzsbycB2.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "blob:http://127.0.0.1:4273/f9ec4bc8-101a-4d1e-8155-0759179b4872"],
+    ["GET", "blob:http://127.0.0.1:4273/5f347748-87d9-4369-9e67-b80e568ecbf0"],
+    ["GET", "blob:http://127.0.0.1:4273/207c3163-52cd-4ce4-8127-38b1bff9d19c"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"],
+    ["GET", "http://127.0.0.1:4273/assets/image.worker-BU-q2bjR.js"]
+  ],
+  "axe": []
+}
