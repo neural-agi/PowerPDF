@@ -13,6 +13,9 @@ test-results/
 .wrangler/
 .dev.vars*
 
+# Generated Store packages and extracted inspection contents
+store/packages/
+
 # Android/Gradle output and local signing configuration
 .gradle/
 **/build/
