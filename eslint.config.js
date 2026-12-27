@@ -6,7 +6,15 @@ import globals from 'globals'
 import tseslint from 'typescript-eslint'
 
 export default defineConfig(
-  { ignores: ['dist/**', 'coverage/**'] },
+  {
+    ignores: [
+      'dist/**',
+      'dist-android/**',
+      'coverage/**',
+      'android/**/build/**',
+      'android/app/src/main/assets/**',
+    ],
+  },
   { ...js.configs.recommended, files: ['**/*.{js,ts,tsx}'] },
   tseslint.configs.recommended,
   {

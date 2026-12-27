@@ -16,7 +16,12 @@
     "test": "vitest run",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "android:web": "npm run typecheck && vite build --mode android",
+    "android:sync": "npm run android:web && cap sync android",
+    "android:build": "npm run android:sync && node scripts/android-gradle.mjs",
+    "android:run": "npm run android:sync && cap run android --no-sync",
+    "android:test:browser": "npm run android:web && playwright test --config playwright.android.config.ts"
   },
   "dependencies": {
     "@capacitor/android": "8.7.2",

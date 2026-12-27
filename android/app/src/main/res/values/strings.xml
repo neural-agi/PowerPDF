@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Power PDF &amp; Image Editor</string>
+    <string name="title_activity_main">Power PDF &amp; Image Editor</string>
+    <string name="app_description">Offline image and PDF tools</string>
+    <string name="package_name">com.powerpdf.editor</string>
+    <string name="custom_url_scheme">com.powerpdf.editor</string>
+</resources>
