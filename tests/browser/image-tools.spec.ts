@@ -316,13 +316,26 @@ test('all three tools work after an offline reload and preserve navigation and t
 }) => {
   const errors: string[] = []
   const unexpectedRequests: string[] = []
+  const appOrigin = new URL(baseURL!).origin
   page.on('pageerror', (error) => errors.push(error.message))
   page.on('console', (message) => {
     if (message.type() === 'error') errors.push(message.text())
   })
   context.on('request', (request) => {
-    if (request.method() !== 'GET' || new URL(request.url()).origin !== new URL(baseURL!).origin) {
-      unexpectedRequests.push(`${request.method()} ${request.url()}`)
+    const method = request.method()
+    const url = new URL(request.url())
+    // Edge opens its Downloads Hub in this context when a download starts.
+    if (
+      method === 'GET' &&
+      url.protocol === 'edge:' &&
+      !request.serviceWorker() &&
+      !request.isNavigationRequest() &&
+      request.frame().url() === 'edge://downloads-hub/'
+    ) {
+      return
+    }
+    if (method !== 'GET' || url.origin !== appOrigin) {
+      unexpectedRequests.push(`${method} ${url.href}`)
     }
   })
   await page.goto('/')
